@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://yuckguedes.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-yuckguedes.github.io-3B82F6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"/></a>
+  <a href="https://www.linkedin.com/in/yuck-guedes-79278a258"><img src="https://img.shields.io/badge/LinkedIn-Yuck%20Guedes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:yuckguedes@gmail.com"><img src="https://img.shields.io/badge/E--mail-yuckguedes@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
 </p>
 
@@ -103,6 +104,6 @@ Sistema web que centraliza informações sobre as unidades de saúde da cidade d
 
 ## 📫 Vamos conversar?
 
-Estou aberto a oportunidades, projetos e conexões na área de tecnologia. Veja meu [portfólio](https://yuckguedes.github.io/) ou me mande um [e-mail](mailto:yuckguedes@gmail.com).
+Estou aberto a oportunidades, projetos e conexões na área de tecnologia. Veja meu [portfólio](https://yuckguedes.github.io/), me chame no [LinkedIn](https://www.linkedin.com/in/yuck-guedes-79278a258) ou mande um [e-mail](mailto:yuckguedes@gmail.com).
 
 <p align="center"><strong>Obrigado pela visita! 🚀</strong></p>
